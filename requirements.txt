@@ -1,0 +1,6 @@
+numpy
+sounddevice
+scipy
+librosa
+matplotlib
+scikit-learn
